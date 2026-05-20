@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="OneDrive">
+      <UniqueIdentifier>{A1F13168-8DBE-8C73-B6D7-7A1BA203C201}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="OneDrive\Documentos">
+      <UniqueIdentifier>{B13AC7CD-1D9C-A4DB-A609-EB8D126ADB9A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="OneDrive\Documentos\SOIL2">
+      <UniqueIdentifier>{49B57B25-B577-AFAF-FE27-3E3C6A29888D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="prueba1">
+      <UniqueIdentifier>{558CA4C3-C16B-235F-CA83-AE3536E289C0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\SOIL2.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\etc1_utils.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\image_DXT.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\image_helper.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\jo_jpeg.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\pkm_helper.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\pvr_helper.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stb_image.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stb_image_write.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stbi_DDS.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stbi_DDS_c.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stbi_ext.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stbi_ext_c.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stbi_pkm.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stbi_pkm_c.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stbi_pvr.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\OneDrive\Documentos\SOIL2\stbi_pvr_c.h">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClInclude>
+    <ClInclude Include="prueba1\Camera.h">
+      <Filter>prueba1</Filter>
+    </ClInclude>
+    <ClInclude Include="prueba1\EBO.h">
+      <Filter>prueba1</Filter>
+    </ClInclude>
+    <ClInclude Include="prueba1\Shader.h">
+      <Filter>prueba1</Filter>
+    </ClInclude>
+    <ClInclude Include="prueba1\Texture.h">
+      <Filter>prueba1</Filter>
+    </ClInclude>
+    <ClInclude Include="prueba1\VAO.h">
+      <Filter>prueba1</Filter>
+    </ClInclude>
+    <ClInclude Include="prueba1\VBO.h">
+      <Filter>prueba1</Filter>
+    </ClInclude>
+    <ClInclude Include="prueba1\camara.h">
+      <Filter>prueba1</Filter>
+    </ClInclude>
+    <ClInclude Include="prueba1\shaderClass.h">
+      <Filter>prueba1</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\OneDrive\Documentos\SOIL2\SOIL2.c">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\OneDrive\Documentos\SOIL2\etc1_utils.c">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\OneDrive\Documentos\SOIL2\image_DXT.c">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\OneDrive\Documentos\SOIL2\image_helper.c">
+      <Filter>OneDrive\Documentos\SOIL2</Filter>
+    </ClCompile>
+    <ClCompile Include="prueba1\EBO.cpp">
+      <Filter>prueba1</Filter>
+    </ClCompile>
+    <ClCompile Include="prueba1\Texture.cpp">
+      <Filter>prueba1</Filter>
+    </ClCompile>
+    <ClCompile Include="prueba1\VAO.cpp">
+      <Filter>prueba1</Filter>
+    </ClCompile>
+    <ClCompile Include="prueba1\VBO.cpp">
+      <Filter>prueba1</Filter>
+    </ClCompile>
+    <ClCompile Include="prueba1\camera.cpp">
+      <Filter>prueba1</Filter>
+    </ClCompile>
+    <ClCompile Include="prueba1\main.cpp">
+      <Filter>prueba1</Filter>
+    </ClCompile>
+    <ClCompile Include="prueba1\shaderClass.cpp">
+      <Filter>prueba1</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

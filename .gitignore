@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+Debug/
+Release/
+x64/
+bin/
+obj/
+ipch/
+
+# Vcpkg (manifest mode creates this folder in repo)
+vcpkg_installed/
+
+# Logs
+*.log

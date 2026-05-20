@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{5b4ffe15-8bf8-4ba8-be43-8aa77306b036}</ProjectGuid>
+    <RootNamespace>prueba1</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>prueba2</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;GLEW_STATIC;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);C:\Users\jahir\OneDrive\Documentos\SOIL2;C:\Users\jahir\OneDrive\Documentos\glew-2.3.1\include;C:\Users\jahir\OneDrive\Documentos\glm-0.9.9.7\include;C:\Users\jahir\OneDrive\Documentos\stb\include;$(ProjectDir)extern\glad\include;C:\Users\jahir\OneDrive\Documentos\glfw\glfw-3.4.bin.WIN64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>glfw3.lib;opengl32.lib;User32.lib;Gdi32.lib;Shell32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Users\jahir\OneDrive\Documentos\glew-2.3.1\lib\Release\x64;C:\Users\jahir\OneDrive\Documentos\glfw\glfw-3.4.bin.WIN64\lib-vc2022;C:\Users\jahir\OneDrive\Documentos\glm-0.9.9.7\include\glm\glm;C:\Users\jahir\OneDrive\Documentos\glfw-3.4\glfw-3.4\include</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;GLEW_STATIC;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir);C:\Users\jahir\OneDrive\Documentos\SOIL2;C:\Users\jahir\OneDrive\Documentos\glew-2.3.1\include;C:\Users\jahir\OneDrive\Documentos\glm-0.9.9.7\include;C:\Users\jahir\OneDrive\Documentos\stb\include;$(ProjectDir)extern\glad\include;C:\Users\jahir\OneDrive\Documentos\glfw\glfw-3.4.bin.WIN64\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>glfw3.lib;opengl32.lib;User32.lib;Gdi32.lib;Shell32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Users\jahir\OneDrive\Documentos\glew-2.3.1\lib\Release\x64;C:\Users\jahir\OneDrive\Documentos\glfw\glfw-3.4.bin.WIN64\lib-vc2022;C:\Users\jahir\OneDrive\Documentos\glm-0.9.9.7\include\glm\glm;C:\Users\jahir\OneDrive\Documentos\glfw-3.4\glfw-3.4\include</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="camera.cpp" />
+    <ClCompile Include="EBO.cpp" />
+    <ClCompile Include="no .cpp" />
+    <ClCompile Include="Mesh.cpp" />
+    <ClCompile Include="Model.cpp" />
+    <ClCompile Include="shaderClass.cpp" />
+    <ClCompile Include="Texture.cpp" />
+    <ClCompile Include="VAO.cpp" />
+    <ClCompile Include="VBO.cpp" />
+    <ClCompile Include="extern\glad\src\gl.c" />
+    <ClCompile Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\SOIL2.c" />
+    <ClCompile Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\etc1_utils.c" />
+    <ClCompile Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\image_DXT.c" />
+    <ClCompile Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\image_helper.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\OneDrive\Documentos\stb\include\stb_image.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\SOIL2.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\etc1_utils.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\image_DXT.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\image_helper.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\jo_jpeg.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\pkm_helper.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\pvr_helper.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_DDS.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_DDS_c.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_ext.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_ext_c.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_pkm.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_pkm_c.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_pvr.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_pvr_c.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stb_image.h" />
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stb_image_write.h" />
+    <ClInclude Include="camara.h" />
+    <ClInclude Include="camera.h" />
+    <ClInclude Include="EBO.h" />
+    <ClInclude Include="json.h" />
+    <ClInclude Include="Mesh.h" />
+    <ClInclude Include="Model.h" />
+    <ClInclude Include="Shader.h" />
+    <ClInclude Include="shaderClass.h" />
+    <ClInclude Include="Texture.h" />
+    <ClInclude Include="VAO.h" />
+    <ClInclude Include="VBO.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion de Punto\res\shaders\lamp.frag" />
+    <None Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion de Punto\res\shaders\lamp.vs" />
+    <None Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion de Punto\res\shaders\lighting.frag" />
+    <None Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion de Punto\res\shaders\lighting.vs" />
+    <None Include="default.frag" />
+    <None Include="default.vert" />
+    <None Include="light.frag" />
+    <None Include="light.vert" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\..\Downloads\cesped.jpg" />
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Combinaciones de Luces Direcciones, Punto y Punto v2\res\images\container2.png" />
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Combinaciones de Luces Direcciones, Punto y Punto v2\res\images\container2_specular.png" />
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion Basica\res\images\image1.jpg" />
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion Basica\res\images\image2.png" />
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion Basica\res\images\image3.png" />
+    <Image Include="lool.jpg" />
+    <Image Include="madera.jpg" />
+    <Image Include="muro.jpg" />
+    <Image Include="muro2.png" />
+    <Image Include="roca.jpg" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

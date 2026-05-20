@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Archivos de origen">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Archivos de encabezado">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Archivos de recursos">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Archivos de recursos\Shaders">
+      <UniqueIdentifier>{2d32eed3-8da3-4433-9c26-7d5382a87902}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de recursos\Textures">
+      <UniqueIdentifier>{f9cd32f8-c508-4a51-8c9c-f9b433aff494}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de recursos\res">
+      <UniqueIdentifier>{736f0096-7f0a-4a44-ad5d-56de31d8b041}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de recursos\res\imagenes">
+      <UniqueIdentifier>{28098ea1-917c-4f26-912e-1a70e6b20e1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archivos de recursos\res\shaders">
+      <UniqueIdentifier>{bab6fd47-37cc-48bf-8929-165975e26936}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="shaderClass.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="VAO.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="VBO.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="EBO.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="camera.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\SOIL2.c">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\etc1_utils.c">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\image_DXT.c">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\image_helper.c">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="Mesh.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+    <ClCompile Include="Model.cpp">
+      <Filter>Archivos de origen</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="VBO.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="VAO.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="shaderClass.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="EBO.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\OneDrive\Documentos\stb\include\stb_image.h">
+      <Filter>Archivos de origen</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="camera.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="camara.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="Shader.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\SOIL2.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\etc1_utils.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\image_DXT.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\image_helper.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\jo_jpeg.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\pkm_helper.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\pvr_helper.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_DDS.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_DDS_c.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_ext.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_ext_c.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_pkm.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_pkm_c.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_pvr.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stbi_pvr_c.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stb_image.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\jahir\OneDrive\Documentos\SOIL2\stb_image_write.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="Mesh.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="Model.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+    <ClInclude Include="json.h">
+      <Filter>Archivos de encabezado</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="default.frag">
+      <Filter>Archivos de recursos\Shaders</Filter>
+    </None>
+    <None Include="default.vert">
+      <Filter>Archivos de recursos\Shaders</Filter>
+    </None>
+    <None Include="light.vert">
+      <Filter>Archivos de recursos\Shaders</Filter>
+    </None>
+    <None Include="light.frag">
+      <Filter>Archivos de recursos\Shaders</Filter>
+    </None>
+    <None Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion de Punto\res\shaders\lamp.frag" />
+    <None Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion de Punto\res\shaders\lamp.vs" />
+    <None Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion de Punto\res\shaders\lighting.frag" />
+    <None Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion de Punto\res\shaders\lighting.vs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\..\Downloads\cesped.jpg">
+      <Filter>Archivos de recursos\Textures</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion Basica\res\images\image1.jpg">
+      <Filter>Archivos de recursos\res\imagenes</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion Basica\res\images\image2.png">
+      <Filter>Archivos de recursos\res\imagenes</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Iluminacion Basica\res\images\image3.png">
+      <Filter>Archivos de recursos\res\imagenes</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Combinaciones de Luces Direcciones, Punto y Punto v2\res\images\container2.png">
+      <Filter>Archivos de recursos</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Downloads\Diferentes Tipos de Iluminacion (1)\Diferentes Tipos de Iluminacion\Combinaciones de Luces Direcciones, Punto y Punto v2\res\images\container2_specular.png">
+      <Filter>Archivos de recursos</Filter>
+    </Image>
+    <Image Include="lool.jpg">
+      <Filter>Archivos de recursos</Filter>
+    </Image>
+    <Image Include="madera.jpg">
+      <Filter>Archivos de recursos</Filter>
+    </Image>
+    <Image Include="muro.jpg">
+      <Filter>Archivos de recursos</Filter>
+    </Image>
+    <Image Include="muro2.png">
+      <Filter>Archivos de recursos</Filter>
+    </Image>
+    <Image Include="roca.jpg">
+      <Filter>Archivos de recursos</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
